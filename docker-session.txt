@@ -1,0 +1,202 @@
+$ docker build --network=host --build-arg PIP_INDEX_URL=http://127.0.0.1:8081/simple -t club-mcp .
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 309B 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.14-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 104B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 2.60kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179
+#5 resolve docker.io/library/python:3.14-slim@sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179 0.1s done
+#5 DONE 0.2s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179
+#5 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed
+#5 extracting sha256:9ecb652be573c707bd41b8b97f2597c2edd52a5ca421b966f5c8fc8a118ba6ed 4.7s done
+#5 DONE 4.9s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179
+#5 extracting sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a
+#5 extracting sha256:c7c16d3ef33b3cb0c930934eafb896736e93e772348aa1bb8e2a92f35bcddc3a 0.3s done
+#5 DONE 5.2s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179
+#5 extracting sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca
+#5 extracting sha256:6cb7ad5146588cc35e78489f7641af38d204793f0934a031ba1df627f5307bca 2.3s done
+#5 DONE 7.4s
+
+#5 [1/5] FROM docker.io/library/python:3.14-slim@sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179
+#5 extracting sha256:0ae2d03beb7340f68a2bd1df5aa2fe05ab966f74e46d33d462c4dffc1824dd48 0.0s done
+#5 DONE 7.5s
+
+#6 [2/5] WORKDIR /app
+#6 DONE 0.0s
+
+#7 [3/5] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 17.32 Looking in indexes: http://127.0.0.1:8081/simple
+#8 17.36 Collecting annotated-types==0.8.0 (from -r requirements.txt (line 1))
+#8 17.38   Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#8 17.48 Collecting anyio==4.15.1 (from -r requirements.txt (line 2))
+#8 17.50   Downloading anyio-4.15.1-py3-none-any.whl (132 kB)
+#8 17.54 Collecting attrs==26.1.0 (from -r requirements.txt (line 3))
+#8 17.56   Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#8 17.60 Collecting cffi==2.1.1 (from -r requirements.txt (line 4))
+#8 17.61   Downloading cffi-2.1.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (222 kB)
+#8 17.65 Collecting click==8.5.0 (from -r requirements.txt (line 5))
+#8 17.66   Downloading click-8.5.0-py3-none-any.whl (125 kB)
+#8 17.70 Collecting cryptography==50.0.2 (from -r requirements.txt (line 6))
+#8 17.71   Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_28_aarch64.whl (4.7 MB)
+#8 17.97      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 297.0 MB/s  0:00:00
+#8 18.04 Collecting h11==0.16.0 (from -r requirements.txt (line 7))
+#8 18.06   Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#8 18.10 Collecting httpcore2==2.13.1 (from -r requirements.txt (line 8))
+#8 18.11   Downloading httpcore2-2.13.1-py3-none-any.whl (83 kB)
+#8 18.16 Collecting httpx2==2.13.1 (from -r requirements.txt (line 9))
+#8 18.17   Downloading httpx2-2.13.1-py3-none-any.whl (95 kB)
+#8 18.23 Collecting idna==3.20 (from -r requirements.txt (line 10))
+#8 18.24   Downloading idna-3.20-py3-none-any.whl (69 kB)
+#8 18.28 Collecting jsonschema==4.26.0 (from -r requirements.txt (line 11))
+#8 18.29   Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#8 18.34 Collecting jsonschema-specifications==2025.9.1 (from -r requirements.txt (line 12))
+#8 18.36   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#8 18.39 Collecting mcp==2.3.0 (from -r requirements.txt (line 13))
+#8 18.40   Downloading mcp-2.3.0-py3-none-any.whl (368 kB)
+#8 18.46 Collecting mcp-types==2.3.0 (from -r requirements.txt (line 14))
+#8 18.47   Downloading mcp_types-2.3.0-py3-none-any.whl (69 kB)
+#8 18.51 Collecting opentelemetry-api==1.45.0 (from -r requirements.txt (line 15))
+#8 18.52   Downloading opentelemetry_api-1.45.0-py3-none-any.whl (60 kB)
+#8 18.55 Collecting pycparser==3.0 (from -r requirements.txt (line 16))
+#8 18.57   Downloading pycparser-3.0-py3-none-any.whl (48 kB)
+#8 18.60 Collecting pydantic==2.13.5 (from -r requirements.txt (line 17))
+#8 18.62   Downloading pydantic-2.13.5-py3-none-any.whl (472 kB)
+#8 18.69 Collecting pydantic_core==2.46.5 (from -r requirements.txt (line 18))
+#8 18.70   Downloading pydantic_core-2.46.5-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (2.0 MB)
+#8 18.73      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 274.9 MB/s  0:00:00
+#8 18.78 Collecting PyJWT==2.15.1 (from -r requirements.txt (line 19))
+#8 18.80   Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#8 18.83 Collecting python-multipart==0.0.32 (from -r requirements.txt (line 20))
+#8 18.85   Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
+#8 18.88 Collecting referencing==0.37.0 (from -r requirements.txt (line 21))
+#8 18.90   Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#8 18.93 Collecting rpds-py==2026.9.1 (from -r requirements.txt (line 22))
+#8 18.94   Downloading rpds_py-2026.9.1-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (373 kB)
+#8 18.98 Collecting sse-starlette==3.5.0 (from -r requirements.txt (line 23))
+#8 18.99   Downloading sse_starlette-3.5.0-py3-none-any.whl (17 kB)
+#8 19.04 Collecting starlette==1.7.0 (from -r requirements.txt (line 24))
+#8 19.06   Downloading starlette-1.7.0-py3-none-any.whl (78 kB)
+#8 19.10 Collecting truststore==0.10.4 (from -r requirements.txt (line 25))
+#8 19.11   Downloading truststore-0.10.4-py3-none-any.whl (18 kB)
+#8 19.15 Collecting typing-inspection==0.4.4 (from -r requirements.txt (line 26))
+#8 19.16   Downloading typing_inspection-0.4.4-py3-none-any.whl (14 kB)
+#8 19.20 Collecting typing_extensions==4.16.0 (from -r requirements.txt (line 27))
+#8 19.21   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 19.24 Collecting uvicorn==0.54.0 (from -r requirements.txt (line 28))
+#8 19.25   Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+#8 21.13 Installing collected packages: typing_extensions, truststore, rpds-py, python-multipart, PyJWT, pycparser, idna, h11, click, attrs, annotated-types, uvicorn, typing-inspection, referencing, pydantic_core, opentelemetry-api, httpcore2, cffi, anyio, starlette, pydantic, jsonschema-specifications, httpx2, cryptography, sse-starlette, mcp-types, jsonschema, mcp
+#8 41.44
+#8 41.47 Successfully installed PyJWT-2.15.1 annotated-types-0.8.0 anyio-4.15.1 attrs-26.1.0 cffi-2.1.1 click-8.5.0 cryptography-50.0.2 h11-0.16.0 httpcore2-2.13.1 httpx2-2.13.1 idna-3.20 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 mcp-2.3.0 mcp-types-2.3.0 opentelemetry-api-1.45.0 pycparser-3.0 pydantic-2.13.5 pydantic_core-2.46.5 python-multipart-0.0.32 referencing-0.37.0 rpds-py-2026.9.1 sse-starlette-3.5.0 starlette-1.7.0 truststore-0.10.4 typing-inspection-0.4.4 typing_extensions-4.16.0 uvicorn-0.54.0
+#8 41.47 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 DONE 41.9s
+
+#9 [5/5] COPY server.py tools.py schedule.json ./
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 6.7s done
+#10 exporting manifest sha256:710c43085cf5ca9ccea4cfceed665a71b08b9427270c527bd19ce3ab8fcad800 0.0s done
+#10 exporting config sha256:60bcd7e7d1a50978c51042c083957db48b3a94227789c3a8733a9af32acf6100 0.0s done
+#10 exporting attestation manifest sha256:7350fd4c1da018a7004a126faebc18db3a26ed4980b3d6d682a0b8ea90e65d7f 0.0s done
+#10 exporting manifest list sha256:97f94f780570ebedfd0cae5e6fe97330254519790cf66263129ae629d3ba02fe done
+#10 naming to docker.io/library/club-mcp:latest done
+#10 unpacking to docker.io/library/club-mcp:latest
+#10 unpacking to docker.io/library/club-mcp:latest 3.3s done
+#10 DONE 10.2s
+
+$ uname -srmo
+Linux 6.18.68-0-virt aarch64 Linux
+$ docker --version
+Docker version 29.9.3, build 5457199aa57c45e990c59c89cab5f02b817238d7
+$ docker run -d --name ipr5 -p 127.0.0.1:8000:8000 club-mcp
+9b803948b0aed5e9f87509d431b67974c5602f5198a0d66d9671bc9d54f67020
+$ docker ps
+CONTAINER ID   IMAGE      COMMAND                  CREATED          STATUS          PORTS                      NAMES
+9b803948b0ae   club-mcp   "python server.py --…"   12 seconds ago   Up 11 seconds   127.0.0.1:8000->8000/tcp   ipr5
+
+$ curl -sS -i http://127.0.0.1:8000/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"ipr-curl","version":"1.0"}}}'
+HTTP/1.1 200 OK
+date: Sun, 20 Dec 2026 07:45:17 GMT
+server: uvicorn
+content-type: application/json
+content-length: 275
+
+{"jsonrpc":"2.0","id":1,"result":{"capabilities":{"prompts":{"listChanged":false},"resources":{"listChanged":false,"subscribe":false},"tools":{"listChanged":false}},"protocolVersion":"2025-11-25","serverInfo":{"name":"Клубное расписание","version":"0.1.0"}}}
+
+$ curl -sS -i http://127.0.0.1:8000/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -H 'MCP-Protocol-Version: 2025-11-25' \
+  --data '{"jsonrpc":"2.0","method":"notifications/initialized"}'
+HTTP/1.1 202 Accepted
+date: Sun, 20 Dec 2026 07:45:17 GMT
+server: uvicorn
+content-type: application/json
+content-length: 0
+
+$ curl -sS -i http://127.0.0.1:8000/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -H 'MCP-Protocol-Version: 2025-11-25' \
+  --data '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
+HTTP/1.1 200 OK
+date: Sun, 20 Dec 2026 07:45:17 GMT
+server: uvicorn
+content-type: application/json
+content-length: 767
+
+{"jsonrpc":"2.0","id":2,"result":{"tools":[{"description":"Проверить связь с сервером","inputSchema":{"properties":{},"type":"object","title":"pingArguments"},"name":"ping","outputSchema":{"properties":{"result":{"title":"Result","type":"string"}},"required":["result"],"type":"object","title":"pingOutput"}},{"description":"Найти аудиторию клуба по точному идентификатору","inputSchema":{"properties":{"club_id":{"title":"Club Id","type":"string"}},"required":["club_id"],"type":"object","title":"lookup_club_roomArguments"},"name":"lookup_club_room","outputSchema":{"properties":{"result":{"title":"Result","type":"string"}},"required":["result"],"type":"object","title":"lookup_club_roomOutput"}}]}}
+
+$ curl -sS -i http://127.0.0.1:8000/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -H 'MCP-Protocol-Version: 2025-11-25' \
+  --data '{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"lookup_club_room","arguments":{"club_id":"orbit"}}}'
+HTTP/1.1 200 OK
+date: Sun, 20 Dec 2026 07:45:17 GMT
+server: uvicorn
+content-type: application/json
+content-length: 135
+
+{"jsonrpc":"2.0","id":4,"result":{"content":[{"text":"Б-204","type":"text"}],"isError":false,"structuredContent":{"result":"Б-204"}}}
+
+$ curl -sS -i http://127.0.0.1:8000/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -H 'MCP-Protocol-Version: 2025-11-25' \
+  --data '{"jsonrpc":"2.0","id":5,"method":"tools/call","params":{"name":"lookup_club_room","arguments":{"club_id":"ORBIT"}}}'
+HTTP/1.1 200 OK
+date: Sun, 20 Dec 2026 07:45:17 GMT
+server: uvicorn
+content-type: application/json
+content-length: 175
+
+{"jsonrpc":"2.0","id":5,"result":{"content":[{"text":"Клуб не найден","type":"text"}],"isError":false,"structuredContent":{"result":"Клуб не найден"}}}
+
+$ docker stop ipr5
+ipr5
